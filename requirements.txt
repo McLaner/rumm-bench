@@ -1,0 +1,13 @@
+anthropic
+openai
+requests
+tqdm
+matplotlib
+Pillow
+pdf2image
+pdfplumber
+pypdf
+datasets
+gradio
+python-telegram-bot
+urllib3

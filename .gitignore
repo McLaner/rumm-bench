@@ -1,0 +1,39 @@
+# Python
+venv/
+__pycache__/
+*.pyc
+*.pyo
+
+dataset_*/images/
+
+# Runtime artifacts
+annotations.db
+pdf_cache/
+results_smoke/
+logs/
+*.bak
+*.presplit
+*.log
+*.zip
+
+# Claude Code local config
+.claude/
+
+# macOS
+.DS_Store
+
+# IDE
+.idea/
+.vscode/
+
+# Personal academic documents
+*.docx
+*.rtf
+*.tex
+*.tex.*
+Archive/
+
+# One-off / exploration scripts
+explore_*.py
+fix_duplicates.py
+generate_report.py

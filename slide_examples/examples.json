@@ -1,0 +1,26 @@
+[
+  {
+    "dataset": "OK-VQA",
+    "image": "slide_examples/okvqa.jpg",
+    "question": "Как называется объект на самом верху этого здания?",
+    "references": ["шпиль", "колокол", "наконечник"]
+  },
+  {
+    "dataset": "Memes",
+    "image": "slide_examples/memes.jpg",
+    "question": "Как подписаны коты на третьем кадре?",
+    "references": ["\"XL\", \"XXL\", \"XXXL\""]
+  },
+  {
+    "dataset": "Spatial",
+    "image": "slide_examples/spatial.jpg",
+    "question": "Что находится внутри сумки?",
+    "references": ["собака"]
+  },
+  {
+    "dataset": "Hallucination",
+    "image": "slide_examples/hallucination.jpg",
+    "question": "Виден ли на изображении велосипед?",
+    "references": ["нет", "на картинке нет велосипед"]
+  }
+]
