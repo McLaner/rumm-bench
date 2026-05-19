@@ -4,6 +4,7 @@ __pycache__/
 *.pyc
 *.pyo
 
+# Dataset images (too large for git; host on HuggingFace)
 dataset_*/images/
 
 # Runtime artifacts
